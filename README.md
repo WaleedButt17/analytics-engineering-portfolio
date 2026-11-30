@@ -2,7 +2,7 @@
 
 Waleed Butt. I build data pipelines and reporting for ecommerce, subscription and lead generation businesses: n8n and APIs into BigQuery, SQL views that hold the business logic, and Looker Studio on top. Most of my work is making sure the numbers match the source system.
 
-**Tools:** BigQuery (SQL), n8n, Looker Studio, Power BI (DAX, data modelling), Google Sheets and Apps Script, Windsor.ai, REST APIs (Stripe, Shopify, Meta, Google Ads and others)
+**Tools:** BigQuery (SQL), n8n, Looker Studio, Power BI (DAX, data modelling), Claude (AI reporting), Google Sheets and Apps Script, Windsor.ai, REST APIs (Stripe, Shopify, Meta, Google Ads and others)
 
 ## Projects
 
@@ -17,6 +17,7 @@ Waleed Butt. I build data pipelines and reporting for ecommerce, subscription an
 | [Telecom Sales and Marketing Data Layer](07-telecom-sales-and-marketing-data-layer/) | Salesforce sales from Google Sheets, ad spend and GA4 in one BigQuery model, with weekly, biweekly and monthly results by market and nationally, before and after QC against the old model, and tables for an AI reporting agent |
 | [Project Management and Resource Allocation (Power BI)](08-powerbi-project-resource-analytics/) | Power BI on Jira issues and worklogs (JSON refreshed every 4 hours): Epic to Task to Sub-task star model, team capacity, planned vs logged hours, leave, project and resource Gantt charts, plan vs actual status |
 | [Customer Service Order Analytics on SAP Data (Power BI)](09-powerbi-order-touches-sap/) | Power BI on SAP order, delivery and order touch extracts (VBAK, LIKP, ZVTOUCH) loaded from SharePoint: touches per order, touchless and automated orders, automation glidepath, year on year and regional views |
+| [AI Daily Performance Report](10-ai-daily-performance-report/) | Claude reads a BigQuery reporting layer (GA4, Google Ads, Stripe, Heap) every day, benchmarks against the same weekday, labels every cause Confirmed, Likely or Not found, and posts a summary plus full report to Slack; provisional days are corrected once final data lands |
 
 
 

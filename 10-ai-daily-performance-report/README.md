@@ -47,18 +47,16 @@ The Claude project holds three files: the report instructions, BigQuery instruct
 
 ## Screenshots
 
-**Slack summary**
+One daily run produces both: the short summary in the Slack channel, which links to the full report in a Slack canvas.
 
-![Slack summary](screenshots/01_slack_summary.png)
+**Daily run: Slack summary and the full report it links to**
 
-**Business result**
+![Slack summary and full report](screenshots/01_summary_and_report.png)
 
-![Business result](screenshots/02_report_business_result.png)
+**Full report, continued: trend and data confidence**
 
-**Trend and data confidence**
+![Trend and data confidence](screenshots/02_trend_and_data_confidence.png)
 
-![Trend and data confidence](screenshots/03_trend_and_data_confidence.png)
+**Full report, continued: drivers, incidents and actions**
 
-**Drivers, incidents and actions**
-
-![Drivers, incidents and actions](screenshots/04_drivers_incidents_actions.png)
+![Drivers, incidents and actions](screenshots/03_drivers_incidents_actions.png)

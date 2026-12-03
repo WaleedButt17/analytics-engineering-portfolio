@@ -11,7 +11,7 @@ An online home decor store buys from wholesale suppliers and resells on Shopify,
 
 I built it in five phases: a product scoring engine, automated listing and delisting, a BigQuery pipeline, and a profit dashboard on top.
 
-> Store name, supplier names and vendor names are removed. Suppliers appear as "Supplier A" and "Supplier B".
+> Store name, supplier names and vendor names are blurred in the screenshots. In the code, suppliers appear as "Supplier A" and "Supplier B".
 >
 > Because of the client's security restrictions I cannot share the SQL or the Make scenarios. The Apps Script, the model description and the screenshots below show what was built.
 

@@ -14,7 +14,7 @@ I built daily n8n pipelines and Python jobs for Amazon into BigQuery, a raw, sta
 
 > Store names, domains, account IDs and credentials are removed. Stores appear as `store_1` to `store_6`. The workflows are the real ones, rebuilt with placeholders.
 >
-> The SQL in [`queries/`](queries/) is the real production SQL with the project ID replaced by `your-project` and store domains replaced by placeholders. The brand name is removed from every dashboard page and Amazon campaign names are blurred.
+> The SQL in [`queries/`](queries/) is the real production SQL with the project ID replaced by `your-project` and store domains replaced by placeholders. The brand name is blurred on every dashboard page and Amazon campaign names are blurred.
 
 ## How it works
 

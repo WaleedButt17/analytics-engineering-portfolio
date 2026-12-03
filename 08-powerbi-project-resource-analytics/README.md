@@ -1,8 +1,7 @@
 # Project Management and Resource Allocation (Power BI, Jira data)
 
-> This is a real client dashboard. Project, client and people names have been replaced
-> ("Project A", "Person 1", "Task 1") or blurred, and the company logo has been removed.
-> The same name always gets the same label on every page. The raw data is not included.
+> This is a real client dashboard. Project, client, task and people names and the
+> company logo are blurred. The raw data is not included.
 
 ## Situation
 

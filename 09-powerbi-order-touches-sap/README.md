@@ -2,7 +2,7 @@
 
 **Stack:** Power BI Desktop and Service, Power Query, DAX, SAP extracts (VBAK, LIKP, ZVTOUCH, customer master) in Excel, SharePoint
 
-> This is a real client dashboard I built for a global consumer goods manufacturer. The brand, the logo, customer names and all IDs are removed from the screenshots. Customers appear as "Customer 1", "Customer 2" and so on, with the same number on every page. The raw SAP data is not included.
+> This is a real client dashboard I built for a global consumer goods manufacturer. The brand, the logo and customer names are blurred in the screenshots. The raw SAP data is not included.
 
 ## Situation
 
